@@ -1,0 +1,14 @@
+Project 5: Smart Water Quality Prediction
+SDG: 6 - Clean Water and Sanitation
+
+Description:
+This app demonstrates a machine-learning classifier using a locally
+generated synthetic water-quality dataset and sample measurements.
+
+Reason for Creation:
+The project introduces data classification while connecting the activity to
+water-quality awareness and sustainable water management.
+
+Conclusion:
+The synthetic labels and model are for learning only. They do not measure
+real water and must not be used to decide whether water is safe to drink.

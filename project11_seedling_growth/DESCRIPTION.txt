@@ -1,0 +1,14 @@
+Project 11: School Garden Growth Log
+SDG: 2 - Zero Hunger
+
+Description:
+This app estimates a classroom seedling's height from its age, sunlight, and
+watering frequency using a model trained on synthetic examples.
+
+Reason for Creation:
+The project introduces regression through a simple school-garden activity
+connected to food-growing and food-security awareness.
+
+Conclusion:
+The estimate is illustrative only. Real plant growth depends on species,
+soil, climate, and many other conditions.

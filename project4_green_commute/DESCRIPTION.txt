@@ -1,0 +1,15 @@
+Project 4: Green Commute Estimator
+SDG: 11 - Sustainable Cities and Communities
+
+Description:
+This app estimates weekly commute emissions from travel distance, commute
+frequency, and a simplified transport-mode factor. It uses synthetic
+classroom data.
+
+Reason for Creation:
+The project helps learners compare how different travel choices may relate to
+transport emissions and sustainable cities.
+
+Conclusion:
+The estimates are illustrative, not official emissions measurements.
+Real emissions vary by location, vehicle, occupancy, and transit system.

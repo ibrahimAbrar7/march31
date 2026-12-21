@@ -1,0 +1,15 @@
+Project 6: Smart Household Energy Use Predictor
+SDG: 7 - Affordable and Clean Energy
+
+Description:
+This app estimates daily household energy use from household size,
+temperature, and appliance-use inputs. Its model is trained on generated
+examples.
+
+Reason for Creation:
+The project helps learners explore how household habits and conditions can
+relate to energy use and introduces regression.
+
+Conclusion:
+The result is a classroom estimate, not a utility-bill forecast or a
+measurement of actual household consumption.

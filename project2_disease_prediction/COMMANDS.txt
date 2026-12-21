@@ -1,0 +1,13 @@
+Run these commands in Windows PowerShell from the cloned repository root:
+
+python --version
+cd .\project2_disease_prediction
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m streamlit run app.py
+
+The app trains its model when it starts. To print separate evaluation metrics,
+run this optional command before starting the app:
+.\.venv\Scripts\python.exe train_model.py
+
+Press Ctrl+C in the terminal to stop the app.

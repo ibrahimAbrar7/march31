@@ -1,0 +1,14 @@
+Project 12: Rest Window
+SDG: 3 - Good Health and Well-Being
+
+Description:
+This app estimates uninterrupted sleep time from hours in bed and reported
+wake-ups using a model trained on synthetic data.
+
+Reason for Creation:
+The project demonstrates a simple regression workflow using a familiar
+well-being topic.
+
+Conclusion:
+The output is a classroom estimate, not a sleep measurement, diagnosis, or
+medical advice. Individual sleep experiences vary.

@@ -1,0 +1,15 @@
+Project 9: Reading Time Estimator
+SDG: 4 - Quality Education
+
+Description:
+This app estimates how long a reading session may take based on page count
+and familiarity with the topic. It uses a small model trained on generated
+examples.
+
+Reason for Creation:
+The project offers a simple way to explore regression and support flexible
+study-session planning.
+
+Conclusion:
+The result is only a rough estimate. Actual reading time varies by person,
+text, and reading conditions.

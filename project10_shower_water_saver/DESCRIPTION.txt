@@ -1,0 +1,15 @@
+Project 10: Drop by Drop - Shower Water Saver
+SDG: 6 - Clean Water and Sanitation
+
+Description:
+This app estimates shower water use from shower length and flow rate, then
+compares it with a scenario that is two minutes shorter. It uses synthetic
+training data.
+
+Reason for Creation:
+The project makes water conservation easier to discuss through a simple
+everyday example.
+
+Conclusion:
+The figures are educational estimates, not measured water use. Actual flow
+depends on the shower and should be measured for a more accurate result.

@@ -1,0 +1,15 @@
+Project 3: The Kitchen Ledger - Food Waste Reduction
+SDG: 12 - Responsible Consumption and Production
+
+Description:
+This app estimates weekly household food waste from a few planning,
+shopping, storage, and leftover-use habits. It also suggests one practical
+habit to consider. The model uses generated teaching data.
+
+Reason for Creation:
+The project encourages discussion about responsible consumption and everyday
+ways households can avoid wasting food.
+
+Conclusion:
+The estimate and suggestions are educational prompts, not measured household
+results or guaranteed waste reductions.

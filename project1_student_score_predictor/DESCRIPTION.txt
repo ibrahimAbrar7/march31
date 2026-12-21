@@ -1,0 +1,15 @@
+Project 1: Student Exam Score Predictor
+SDG: 4 - Quality Education
+
+Description:
+This app uses a regression model to estimate an exam score from study hours,
+attendance, previous scores, and sleep hours. Its training data is generated
+for classroom demonstration.
+
+Reason for Creation:
+The project demonstrates how AI can explore patterns in study habits and help
+students discuss study planning and academic performance.
+
+Conclusion:
+The model provides an estimate, not an official grade or a guarantee of
+future performance. Results depend on synthetic training examples.

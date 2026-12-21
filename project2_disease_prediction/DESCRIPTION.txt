@@ -1,0 +1,14 @@
+Project 2: Diabetes Progression Estimator
+SDG: 3 - Good Health and Well-Being
+
+Description:
+This app uses scikit-learn's diabetes teaching dataset to estimate a
+quantitative disease-progression score from standardized baseline features.
+
+Reason for Creation:
+The project demonstrates regression on a public health dataset and introduces
+how data science can be used to explore health-related measurements.
+
+Conclusion:
+The output is a relative educational estimate, not a diagnosis, probability,
+or medical recommendation. The dataset's values are standardized indexes.
