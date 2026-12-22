@@ -1,0 +1,11 @@
+Run these commands in Windows PowerShell from the cloned repository root:
+
+python --version
+cd .\project13_recycling_sorting_guide
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe generate_data.py
+.\.venv\Scripts\python.exe train_model.py
+.\.venv\Scripts\python.exe -m streamlit run app.py
+
+Press Ctrl+C in the terminal to stop the app.

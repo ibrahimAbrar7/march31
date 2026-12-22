@@ -12,3 +12,103 @@ connected to food-growing and food-security awareness.
 Conclusion:
 The estimate is illustrative only. Real plant growth depends on species,
 soil, climate, and many other conditions.
+
+VIVA QUESTIONS AND ANSWERS
+
+1. What is the aim of this project?
+   To demonstrate an estimate of seedling height from age, sunlight, and
+   watering frequency in a classroom garden example.
+
+2. Which SDG is connected to this project?
+   SDG 2, Zero Hunger. The school-garden theme can support discussion about
+   growing food, but the model does not address food supply directly.
+
+3. What is the problem statement?
+   To demonstrate regression by estimating a numerical plant-height target
+   from a simple growth index.
+
+4. Is this classification or regression?
+   Regression, because the output is a continuous height in centimetres.
+
+5. Is this supervised or unsupervised learning?
+   Supervised learning, because each synthetic example has a growth-index
+   input and a height target.
+
+6. Where does the dataset come from?
+   generate_data.py creates 400 synthetic records using Python's random
+   module and seed 42. They are not measurements from real plants.
+
+7. What inputs does the app ask the user for?
+   Days since sprouting, average sunlight hours per day, and watering days
+   per week.
+
+8. What is growth_index?
+   It combines age, sunlight, and watering frequency using the same
+   illustrative formula in the generator and app:
+   age * (0.7 + sunlight/20) * (0.75 + watering_days/20).
+
+9. What is the target variable?
+   height_cm, a synthetic seedling height in centimetres.
+
+10. How is the synthetic height generated?
+    The generator multiplies growth_index by 0.28, adds Gaussian random
+    variation, and keeps the result at or above 0.1 cm.
+
+11. Which algorithm is used?
+    LinearRegression from scikit-learn.
+
+12. Why use Linear Regression?
+    It demonstrates a simple relationship between one numerical feature,
+    growth_index, and a continuous height target.
+
+13. Does the model receive age, sunlight, and watering separately?
+    No. The app combines them into one growth_index value, and the model
+    receives that single feature.
+
+14. How are training and test records split?
+    trainingdata.py uses an 80/20 train_test_split with random_state=42.
+
+15. What is MAE?
+    Mean Absolute Error is the average absolute difference between predicted
+    and generated height, measured in centimetres.
+
+16. What does R-squared mean?
+    It compares predictions with a mean-target baseline on the held-out
+    synthetic data. It does not show real plant-growth accuracy.
+
+17. Why are the scores only educational?
+    Both training and test examples are generated from the same simplified
+    formula, not from observed seedlings.
+
+18. Does the estimate represent every plant species?
+    No. Species, soil, climate, pot size, pests, and many other variables
+    affect actual growth but are not represented by this model.
+
+19. What does the app encourage users to do?
+    Use the estimate as a prompt to observe and record a real seedling over
+    time, rather than treating the result as a measurement.
+
+20. What are the main limitations?
+    Synthetic data, a single model feature, simplified growth assumptions,
+    and no validation against real plant measurements.
+
+21. How could the project be improved?
+    Record real observations for a clearly identified plant species, measure
+    conditions consistently, collect data across growth stages, and evaluate
+    on separate plants.
+
+22. How does this connect to SDG 2?
+    A school garden can prompt learning about food growing and food security.
+    This small estimator does not predict crop yield or solve hunger.
+
+23. What happens if the saved model is missing or incompatible?
+    The app asks the user to generate data and train the model; it also checks
+    the scikit-learn version before making a prediction.
+
+24. What are the AI Project Cycle stages?
+    Problem scoping, data generation, data exploration, modelling,
+    evaluation, and deployment in the Streamlit app.
+
+25. How do you run the project?
+    From the project folder, run `python generate_data.py`, then
+    `python trainingdata.py`, then `python -m streamlit run app.py`.

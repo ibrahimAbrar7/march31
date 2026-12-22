@@ -1,0 +1,135 @@
+Project 14: Healthy Plate Checker
+SDG: 3 - Good Health and Well-Being
+
+Description:
+This app demonstrates a simple classifier that explores food-group variety
+in a sample plate. Its training data is synthetically generated for learning
+about the AI Project Cycle.
+
+Reason for Creation:
+The project introduces data generation, classification, model evaluation,
+and responsible discussion of health-related AI examples.
+
+Conclusion:
+The labels are based on a simplified rule applied to generated data. The
+model is not a nutrition tool, medical device, or source of personal advice.
+Dietary needs vary, and people should consult trusted professionals for
+personal health guidance.
+
+VIVA QUESTIONS AND ANSWERS
+
+1. What is the aim of this project?
+   To demonstrate classification of sample plate proportions into two
+   labels describing food-group variety.
+
+2. Which SDG is connected to the project?
+   SDG 3, Good Health and Well-Being. The connection is an educational
+   discussion about food-group variety, not personal nutrition advice.
+
+3. What is the problem statement?
+   To use the percentages of five food groups as inputs for a simple
+   classification demonstration.
+
+4. Is this classification or regression?
+   Classification, because the output is one of two text labels:
+   Variety across groups or Explore more variety.
+
+5. Is this supervised or unsupervised learning?
+   Supervised learning, because each generated plate has a label created by
+   a rule.
+
+6. Where does the dataset come from?
+   generate_data.py produces 800 synthetic examples using Python's random
+   module and seed 42. It is not a food or nutrition survey.
+
+7. What are the input features?
+   Percentages for vegetables, fruit, whole grains, protein foods, and other
+   foods.
+
+8. Why should the percentages add up to 100?
+   They represent the proportions of the whole sample plate. The app checks
+   the total and only predicts when it equals 100%.
+
+9. What is the target variable?
+   plate_check, with the two food-group-variety labels.
+
+10. How are the labels generated?
+    A plate is labelled Variety across groups when vegetables plus fruit
+    total at least 30%, whole grains are between 15% and 45%, protein foods
+    are between 10% and 35%, and other foods are no more than 25%.
+    Otherwise it receives Explore more variety.
+
+11. Which algorithm is used?
+    A DecisionTreeClassifier with maximum depth 6.
+
+12. Why use a decision tree?
+    It is a simple classifier that makes decisions through feature splits
+    and is suitable for demonstrating a rule-based classification problem.
+
+13. How are the example plate proportions generated?
+    The generator chooses four random boundaries between 0 and 100. The
+    differences between consecutive boundaries create five portions that
+    sum to 100%.
+
+14. How are training and test records split?
+    train_test_split uses 80% for training and 20% for testing, stratified
+    by label, with random_state=42.
+
+15. What does stratification do?
+    It keeps the class proportions approximately consistent between the
+    training and test sets.
+
+16. What does accuracy mean here?
+    It is the proportion of held-out synthetic examples classified with the
+    same label as the generator's rule.
+
+17. Does the label mean a plate is healthy?
+    No. It only describes whether the synthetic proportions satisfy the
+    project's simple variety rule. It is not a health judgment.
+
+18. Is the app a nutrition tool?
+    No. It does not consider age, allergies, culture, medical conditions,
+    dietary needs, serving sizes, or nutrient quality.
+
+19. Why can a good test accuracy still be misleading?
+    The test labels were created by the same simplified rule used to
+    generate the training labels. This does not validate nutrition outcomes.
+
+20. What happens if the plate percentages do not total 100?
+    The app shows the entered total and asks the user to adjust the values.
+    It does not send that invalid plate to the model.
+
+21. Why are food-group proportions a simplification?
+    Foods within a group vary greatly, and percentages alone do not describe
+    nutrients, portion sizes, preparation, or an individual's needs.
+
+22. What are the main limitations?
+    The dataset and labels are synthetic, the rule is simplified, and the
+    app has no clinical or nutrition validation.
+
+23. How could the project be improved?
+    Use reviewed educational guidelines, document the intended audience,
+    test with nutrition professionals, and clearly protect users from
+    personalized health claims.
+
+24. What ethical point should you explain?
+    Food and health advice can affect people differently. The app should not
+    judge meals or replace advice from qualified professionals.
+
+25. What happens if the model or CSV file is missing?
+    If the model is missing, the app asks the user to generate the dataset
+    and train the classifier. If only the CSV is missing, prediction still
+    works with the saved model, but the training-data preview is unavailable
+    and the app suggests generating the CSV.
+
+26. What is the role of Streamlit?
+    Streamlit provides sliders, input-total validation, prediction output,
+    and a preview of the generated training data.
+
+27. What are the AI Project Cycle stages?
+    Problem scoping, data generation, data exploration, modelling,
+    evaluation, and deployment in the Streamlit app.
+
+28. How do you run the project?
+    From the project folder, run `python generate_data.py`, then
+    `python train_model.py`, then `python -m streamlit run app.py`.

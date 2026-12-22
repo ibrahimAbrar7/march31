@@ -1,0 +1,10 @@
+Run these commands in Command Prompt from the cloned repository root:
+
+cd project16_beach_litter_estimator
+python -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\python.exe generate_data.py
+.venv\Scripts\python.exe train_model.py
+.venv\Scripts\python.exe -m streamlit run app.py
+
+Press Ctrl+C in Command Prompt to stop the app.

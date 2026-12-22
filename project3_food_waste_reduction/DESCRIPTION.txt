@@ -13,3 +13,132 @@ ways households can avoid wasting food.
 Conclusion:
 The estimate and suggestions are educational prompts, not measured household
 results or guaranteed waste reductions.
+
+VIVA QUESTIONS AND ANSWERS
+
+1. What is the aim of this project?
+   To estimate example weekly household food waste from planning, shopping,
+   storage, and leftover-use habits, and encourage discussion about reducing
+   waste.
+
+2. Which SDG is connected to this project?
+   SDG 12, Responsible Consumption and Production. The project discusses
+   household habits related to responsible consumption.
+
+3. What is the problem statement?
+   To demonstrate regression on household-habit inputs and explore possible
+   food-waste prevention actions.
+
+4. Is this classification or regression?
+   Regression. The model predicts a continuous estimate of weekly food waste
+   in kilograms.
+
+5. Is this supervised or unsupervised learning?
+   Supervised learning, because every generated example has features and a
+   numeric weekly-food-waste target.
+
+6. Where does the data come from?
+   generate_data.py creates synthetic teaching data locally. It is not
+   measured or collected from real households.
+
+7. How many records are generated?
+   The data generator creates 1,600 records with NumPy's random generator and
+   seed 42.
+
+8. What are the input features?
+   Household size, meals cooked per week, meal-plan days, leftover portions
+   reused per week, fresh items bought per week, and a food-storage habit
+   score.
+
+9. What is the target variable?
+   weekly_food_waste_kg, the generated estimate of household food waste in
+   kilograms per week.
+
+10. How is the synthetic target calculated?
+    The generator uses a made-up weighted formula: household size, meals
+    cooked, and fresh items increase the score; planning days, reused
+    leftovers, and storage score reduce it. Gaussian noise is added and the
+    result is clipped to a minimum of 0.05 kg.
+
+11. Does this formula prove these habits cause less food waste?
+    No. The relationships are written into the synthetic formula. They are
+    not evidence from real households or a controlled study.
+
+12. Which algorithm is used?
+    RandomForestRegressor with 160 trees, minimum 3 samples per leaf, and
+    random_state=42.
+
+13. Why use a Random Forest Regressor?
+    It combines decision trees and can model non-linear patterns in tabular
+    data. It is used here as an educational regression method.
+
+14. What is the target unit?
+    Kilograms per week (kg/week).
+
+15. How are training and test records separated?
+    train_test_split uses 80% for training and 20% for testing, with
+    random_state=42.
+
+16. What is MAE?
+    Mean Absolute Error is the average absolute difference between the
+    predicted and generated weekly-waste values, measured in kg/week.
+
+17. What does R-squared indicate?
+    It compares model predictions with a mean-target baseline on the test
+    data. It is not a percentage of correct predictions and does not establish
+    real-world accuracy.
+
+18. Why is the test score not proof that the app works for a real household?
+    Both training and test examples are generated from the same artificial
+    formula. Test metrics measure agreement with that formula, not measured
+    food waste.
+
+19. How does the app produce its practical action suggestion?
+    It uses simple if/elif rules on selected habits, such as meal-planning
+    days, leftover reuse, storage score, and fresh items bought. This
+    suggestion logic is separate from the Random Forest prediction.
+
+20. How is the monthly equivalent estimated?
+    The app multiplies its weekly estimate by 4.33, an approximate number of
+    weeks in a month.
+
+21. What is the synthetic-data median used for?
+    It is displayed as a reference from the generated dataset only. It is not
+    a real-world household benchmark.
+
+22. What does feature importance mean in this app?
+    It shows how the fitted Random Forest used inputs when building trees.
+    It does not show causation or prove that changing an input will reduce
+    actual waste.
+
+23. What does the storage habit score mean?
+    It is an illustrative slider from 1 to 5, where a higher value describes
+    more consistent storage habits in the demo.
+
+24. What happens if the dataset or model file is missing?
+    The app stops and tells the user to generate the dataset and train the
+    model. If the saved model cannot be read or its scikit-learn version
+    differs, the app also asks the user to retrain it in the current environment.
+
+25. What are the main limitations?
+    The training data is synthetic, the output is not measured household
+    waste, and real food waste depends on many factors not represented in the
+    inputs.
+
+26. What ethical point should you mention?
+    The app should encourage ideas without judging households or implying
+    that people have a particular environmental impact based on a synthetic
+    estimate.
+
+27. How could the project be improved?
+    Use a documented and privacy-respecting real household dataset, validate
+    measurements, compare models, test on independent households, and
+    evaluate whether suggested actions are practical.
+
+28. What are the AI Project Cycle stages?
+    Problem scoping, data acquisition or generation, data exploration,
+    modelling, evaluation, and deployment in the Streamlit app.
+
+29. How do you run the project?
+    From the project folder, install requirements, run `python generate_data.py`,
+    run `python train_model.py`, and then `python -m streamlit run app.py`.

@@ -13,3 +13,122 @@ transport emissions and sustainable cities.
 Conclusion:
 The estimates are illustrative, not official emissions measurements.
 Real emissions vary by location, vehicle, occupancy, and transit system.
+
+VIVA QUESTIONS AND ANSWERS
+
+1. What is the aim of this project?
+   To estimate illustrative weekly commute emissions from travel distance,
+   commute frequency, and a simplified transport emission factor.
+
+2. Which SDG is connected to the project?
+   SDG 11, Sustainable Cities and Communities. It encourages discussion about
+   transport choices and urban sustainability.
+
+3. What is the problem statement?
+   To demonstrate a regression model that compares estimated emissions for
+   different commute scenarios.
+
+4. Is this classification or regression?
+   Regression, because the output is a continuous estimate in kg CO2e per
+   week.
+
+5. Is the model supervised or unsupervised?
+   Supervised, because each generated input row has a numerical emissions
+   target.
+
+6. Where does the training data come from?
+   train_model.py generates 1,800 synthetic examples in memory. The examples
+   are not measured journeys or official emissions data.
+
+7. What are the model features?
+   One-way distance in km, commute days per week, and an emission factor per
+   passenger-kilometre.
+
+8. What is the target variable?
+   weekly_emissions_kg, expressed as estimated kilograms of carbon-dioxide
+   equivalent per week (kg CO2e/week).
+
+9. How is the synthetic target calculated?
+   The generator calculates round-trip distance, multiplies by commute days
+   and the chosen emission factor, adds small random noise for non-zero
+   factors, clips results at zero, and rounds to two decimal places.
+
+10. Which model is actually trained?
+    train_model.py trains scikit-learn's HistGradientBoostingRegressor. It
+    builds boosted decision trees in stages to reduce prediction error.
+
+11. How does the app identify the trained algorithm?
+    Its “About the model” section names HistGradientBoostingRegressor, which
+    matches the model trained and saved by train_model.py.
+
+12. Why use a regression model?
+    The target is a numerical emissions estimate, so regression is appropriate
+    for this demonstration.
+
+13. What does an emission factor represent?
+    It is an illustrative amount of CO2-equivalent per passenger-kilometre
+    used in the formula. The factors are simplified examples, not official
+    or location-specific values.
+
+14. How does the app represent travel modes?
+    Walk and bicycle use zero factors; train/metro uses 0.041; bus uses 0.089;
+    solo car uses 0.192; carpool divides the solo-car factor by the selected
+    number of people sharing.
+
+15. How does the app calculate the carpool factor?
+    It divides the solo-car factor, 0.192, by the number of people sharing
+    the car.
+
+16. How does the app compare against a solo car?
+    It makes a second model prediction for the same route and commute days
+    using the solo-car factor, then displays the non-negative difference.
+
+17. How are train and test data separated?
+    The training script uses an 80/20 train_test_split with random_state=42.
+
+18. What is MAE?
+    Mean Absolute Error is the average absolute prediction error in
+    kg CO2e/week on the held-out synthetic test set.
+
+19. What does R-squared show?
+    It compares predictions against a mean-target baseline on the test set.
+    It is not a percentage of correct answers or proof of real-world
+    emissions accuracy.
+
+20. Why are test metrics limited?
+    The test set is generated from the same simplified formula as the
+    training set. It tests learning that formula, not real travel emissions.
+
+21. Why is the output clipped at zero?
+    Negative emissions are not meaningful for this estimate; the model output
+    is therefore limited to a minimum of zero in the app.
+
+22. What are the main limitations?
+    Synthetic data, simplified factors, no location or vehicle details, and
+    no measurement of actual passenger occupancy or transit operations.
+
+23. Does a lower estimate prove a travel choice is always better?
+    No. The comparison only uses simplified factors. Accessibility, safety,
+    availability, vehicle occupancy, and local conditions also matter.
+
+24. How does this connect to SDG 11?
+    It gives students a way to discuss transport choices and sustainable
+    cities; it does not measure citywide sustainability.
+
+25. What happens if model.pkl is missing or incompatible?
+    The app displays an error and asks the user to train the model. The saved
+    model records its scikit-learn version, which the app checks.
+
+26. What is HistGradientBoosting?
+    It is a gradient-boosting method that builds decision trees sequentially,
+    with later trees correcting errors made by earlier ones.
+
+27. How could the project be improved?
+    Use well-documented location-specific transport data and verified
+    emissions factors, evaluate against real measured journeys, and align
+    the app's algorithm description with the training code.
+
+28. How do you run the project?
+    From the project folder, install requirements, run `python train_model.py`
+    to generate data and train the model, then run
+    `python -m streamlit run app.py`.

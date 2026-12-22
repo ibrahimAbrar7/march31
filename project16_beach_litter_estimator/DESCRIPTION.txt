@@ -1,0 +1,125 @@
+Project 16: Beach Litter Estimator
+SDG: 14 - Life Below Water
+
+Description:
+This app uses linear regression to estimate weekly beach litter from
+illustrative visitor, public-bin, and cleanup-frequency inputs. The training
+examples are generated for a classroom demonstration.
+
+Reason for Creation:
+The project introduces data generation, regression, model evaluation, and
+discussion of marine litter and environmental care.
+
+Conclusion:
+The model is trained on synthetic assumptions, not observations from beaches.
+Its estimates are for learning only and are not suitable for real cleanup
+planning or environmental measurement.
+
+VIVA QUESTIONS AND ANSWERS
+
+1. What is the aim of this project?
+   To demonstrate regression by estimating weekly beach-litter items from
+   visitor numbers, public bins, and cleanup frequency.
+
+2. Which SDG is connected to the project?
+   SDG 14, Life Below Water. The project uses marine litter as a classroom
+   discussion topic, but does not measure ocean pollution.
+
+3. What is the problem statement?
+   To show how a small regression model can estimate a numerical litter
+   target from three illustrative inputs.
+
+4. Is this classification or regression?
+   Regression, because the output is a numerical estimate of litter items
+   per week.
+
+5. Is this supervised or unsupervised learning?
+   Supervised learning, because generated records include both features and
+   an estimated_litter_items_per_week target.
+
+6. Where does the dataset come from?
+   generate_data.py generates 800 synthetic examples with Python's random
+   module and seed 42. They are not observations collected from beaches.
+
+7. What are the input features?
+   Average daily visitors, number of public bins, and cleanup days per week.
+
+8. What is the target variable?
+   estimated_litter_items_per_week, a generated estimate of litter items per
+   week.
+
+9. How is the synthetic target calculated?
+   The generator starts with 60, adds 0.04 times daily visitors, subtracts
+   1.2 times public bins and 3 times cleanup days, adds Gaussian noise with
+   standard deviation 8, and limits the result to zero or above.
+
+10. Which algorithm is used?
+    LinearRegression from scikit-learn.
+
+11. Why use Linear Regression?
+    It is a simple way to demonstrate how numerical inputs relate to a
+    continuous target.
+
+12. What direction do the generator's assumptions imply?
+    More visitors increase the synthetic target, while more bins and cleanup
+    days reduce it. These directions are built into the formula and are not
+    conclusions from beach observations.
+
+13. How are training and test examples split?
+    train_test_split uses 80% for training and 20% for testing, with
+    random_state=42.
+
+14. What is MAE?
+    Mean Absolute Error is the average absolute difference between predicted
+    and generated litter counts, in items per week.
+
+15. What is RMSE?
+    Root Mean Squared Error is the square root of the average squared error.
+    It is also measured in litter items per week and gives larger errors
+    relatively more weight.
+
+16. What does R-squared mean?
+    It compares predictions with a mean-target baseline on the test examples.
+    It is not a percentage of correct answers or proof about real beaches.
+
+17. Why are the test metrics limited?
+    Training and test data are generated from the same formula. The metrics
+    evaluate how the model learns that formula, not real litter counts.
+
+18. What happens if the model predicts a negative value?
+    app.py limits the displayed estimate to zero or above.
+
+19. Can this estimate be used to plan a real beach cleanup?
+    No. The data is synthetic and omits factors such as beach area, tides,
+    litter types, weather, local waste sources, and actual collection records.
+
+20. What are the main limitations?
+    Synthetic labels, a simplified formula, no field measurements, and no
+    geographic or seasonal context.
+
+21. How could the project be improved?
+    Collect repeated, documented beach-survey data with consistent methods,
+    include relevant environmental factors, and evaluate on beaches and time
+    periods not used for training.
+
+22. What is the connection to SDG 14?
+    It provides an educational example for discussing marine litter and
+    protecting aquatic ecosystems. It does not measure SDG 14 progress.
+
+23. What ethical or practical point should you mention?
+    Do not present synthetic predictions as environmental facts or use them
+    to allocate real cleanup resources.
+
+24. What happens if the model or dataset file is missing?
+    If the model is missing, the app asks the user to generate the data and
+    train the model. If only the CSV is missing, prediction still works
+    with the saved model, but the training-data preview and chart are
+    unavailable and the app suggests generating the CSV.
+
+25. What is the role of Streamlit?
+    Streamlit provides the input sliders, prediction display, training-data
+    preview, and scatter chart.
+
+26. How do you run the project?
+    From the project folder, run `python generate_data.py`, then
+    `python train_model.py`, then `python -m streamlit run app.py`.

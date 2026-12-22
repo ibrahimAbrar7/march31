@@ -1,0 +1,501 @@
+material,has_food_residue,suggested_bin
+yard waste,False,Compost
+glass,False,Recycling
+cardboard,False,Recycling
+yard waste,False,Compost
+mixed material,True,Landfill
+food scraps,False,Compost
+yard waste,False,Compost
+cardboard,False,Recycling
+fabric,False,Landfill
+fabric,True,Landfill
+cardboard,True,Landfill
+mixed material,True,Landfill
+food scraps,False,Compost
+plastic,True,Landfill
+glass,False,Recycling
+cardboard,True,Landfill
+yard waste,False,Compost
+plastic,False,Recycling
+metal,True,Landfill
+mixed material,True,Landfill
+food scraps,True,Compost
+fabric,False,Landfill
+plastic,False,Recycling
+fabric,True,Landfill
+mixed material,True,Landfill
+mixed material,False,Landfill
+yard waste,False,Compost
+cardboard,True,Landfill
+yard waste,False,Compost
+yard waste,True,Compost
+glass,True,Landfill
+metal,False,Recycling
+metal,True,Landfill
+cardboard,True,Landfill
+yard waste,False,Compost
+fabric,False,Landfill
+paper,True,Landfill
+plastic,True,Landfill
+fabric,False,Landfill
+metal,False,Recycling
+cardboard,False,Recycling
+metal,True,Landfill
+glass,False,Recycling
+cardboard,True,Landfill
+cardboard,True,Landfill
+plastic,True,Landfill
+paper,True,Landfill
+paper,False,Recycling
+fabric,True,Landfill
+mixed material,True,Landfill
+mixed material,True,Landfill
+metal,False,Recycling
+paper,True,Landfill
+yard waste,False,Compost
+yard waste,False,Compost
+paper,True,Landfill
+mixed material,False,Landfill
+plastic,True,Landfill
+mixed material,True,Landfill
+fabric,True,Landfill
+fabric,False,Landfill
+yard waste,True,Compost
+metal,False,Recycling
+glass,True,Landfill
+paper,True,Landfill
+food scraps,True,Compost
+fabric,False,Landfill
+fabric,False,Landfill
+glass,False,Recycling
+paper,True,Landfill
+paper,False,Recycling
+mixed material,True,Landfill
+foam,False,Landfill
+yard waste,True,Compost
+glass,False,Recycling
+food scraps,False,Compost
+mixed material,False,Landfill
+yard waste,True,Compost
+yard waste,False,Compost
+paper,True,Landfill
+fabric,False,Landfill
+glass,True,Landfill
+cardboard,False,Recycling
+glass,True,Landfill
+metal,True,Landfill
+fabric,True,Landfill
+yard waste,False,Compost
+cardboard,False,Recycling
+metal,False,Recycling
+mixed material,False,Landfill
+mixed material,False,Landfill
+food scraps,False,Compost
+food scraps,False,Compost
+yard waste,False,Compost
+metal,False,Recycling
+fabric,False,Landfill
+glass,True,Landfill
+cardboard,False,Recycling
+mixed material,True,Landfill
+cardboard,True,Landfill
+plastic,False,Recycling
+yard waste,False,Compost
+plastic,True,Landfill
+plastic,True,Landfill
+foam,False,Landfill
+yard waste,False,Compost
+plastic,True,Landfill
+yard waste,False,Compost
+cardboard,False,Recycling
+fabric,True,Landfill
+paper,True,Landfill
+paper,True,Landfill
+foam,False,Landfill
+yard waste,True,Compost
+fabric,False,Landfill
+food scraps,False,Compost
+yard waste,False,Compost
+paper,True,Landfill
+foam,True,Landfill
+cardboard,True,Landfill
+food scraps,False,Compost
+plastic,False,Recycling
+plastic,True,Landfill
+foam,True,Landfill
+plastic,True,Landfill
+paper,False,Recycling
+glass,False,Recycling
+food scraps,False,Compost
+metal,False,Recycling
+food scraps,True,Compost
+fabric,False,Landfill
+food scraps,False,Compost
+paper,False,Recycling
+mixed material,False,Landfill
+cardboard,True,Landfill
+yard waste,False,Compost
+mixed material,False,Landfill
+mixed material,False,Landfill
+plastic,True,Landfill
+glass,False,Recycling
+metal,False,Recycling
+glass,True,Landfill
+paper,True,Landfill
+foam,True,Landfill
+yard waste,False,Compost
+foam,False,Landfill
+yard waste,False,Compost
+fabric,True,Landfill
+paper,True,Landfill
+yard waste,False,Compost
+metal,True,Landfill
+paper,True,Landfill
+fabric,True,Landfill
+mixed material,False,Landfill
+fabric,True,Landfill
+yard waste,False,Compost
+glass,False,Recycling
+yard waste,False,Compost
+glass,True,Landfill
+mixed material,False,Landfill
+metal,False,Recycling
+glass,True,Landfill
+glass,False,Recycling
+yard waste,True,Compost
+glass,False,Recycling
+food scraps,True,Compost
+paper,True,Landfill
+paper,True,Landfill
+fabric,True,Landfill
+fabric,False,Landfill
+yard waste,False,Compost
+paper,False,Recycling
+metal,False,Recycling
+plastic,False,Recycling
+food scraps,True,Compost
+metal,False,Recycling
+metal,False,Recycling
+cardboard,False,Recycling
+metal,True,Landfill
+mixed material,False,Landfill
+cardboard,False,Recycling
+paper,True,Landfill
+food scraps,False,Compost
+metal,True,Landfill
+cardboard,True,Landfill
+paper,False,Recycling
+plastic,False,Recycling
+foam,False,Landfill
+cardboard,True,Landfill
+metal,True,Landfill
+cardboard,False,Recycling
+food scraps,False,Compost
+plastic,True,Landfill
+glass,False,Recycling
+glass,True,Landfill
+fabric,True,Landfill
+fabric,True,Landfill
+food scraps,False,Compost
+glass,False,Recycling
+mixed material,True,Landfill
+food scraps,False,Compost
+mixed material,True,Landfill
+metal,True,Landfill
+plastic,False,Recycling
+plastic,False,Recycling
+glass,False,Recycling
+plastic,False,Recycling
+fabric,False,Landfill
+metal,True,Landfill
+yard waste,True,Compost
+mixed material,True,Landfill
+yard waste,True,Compost
+fabric,True,Landfill
+plastic,True,Landfill
+plastic,True,Landfill
+fabric,False,Landfill
+cardboard,True,Landfill
+plastic,False,Recycling
+mixed material,True,Landfill
+plastic,False,Recycling
+glass,True,Landfill
+cardboard,True,Landfill
+mixed material,True,Landfill
+foam,True,Landfill
+foam,False,Landfill
+fabric,True,Landfill
+paper,False,Recycling
+glass,True,Landfill
+yard waste,False,Compost
+glass,False,Recycling
+cardboard,False,Recycling
+food scraps,False,Compost
+cardboard,True,Landfill
+mixed material,False,Landfill
+foam,True,Landfill
+mixed material,False,Landfill
+plastic,True,Landfill
+plastic,False,Recycling
+paper,False,Recycling
+yard waste,True,Compost
+cardboard,False,Recycling
+fabric,True,Landfill
+food scraps,False,Compost
+yard waste,True,Compost
+paper,True,Landfill
+fabric,True,Landfill
+foam,True,Landfill
+fabric,True,Landfill
+paper,True,Landfill
+foam,True,Landfill
+cardboard,True,Landfill
+fabric,True,Landfill
+cardboard,True,Landfill
+foam,False,Landfill
+glass,False,Recycling
+glass,True,Landfill
+metal,False,Recycling
+paper,False,Recycling
+cardboard,True,Landfill
+paper,False,Recycling
+yard waste,True,Compost
+plastic,True,Landfill
+fabric,True,Landfill
+plastic,False,Recycling
+cardboard,True,Landfill
+plastic,False,Recycling
+mixed material,True,Landfill
+foam,False,Landfill
+metal,True,Landfill
+plastic,True,Landfill
+fabric,False,Landfill
+foam,False,Landfill
+glass,True,Landfill
+foam,False,Landfill
+plastic,True,Landfill
+plastic,False,Recycling
+foam,False,Landfill
+mixed material,False,Landfill
+plastic,False,Recycling
+yard waste,True,Compost
+paper,True,Landfill
+paper,False,Recycling
+glass,True,Landfill
+metal,False,Recycling
+foam,True,Landfill
+metal,True,Landfill
+glass,True,Landfill
+glass,False,Recycling
+foam,False,Landfill
+fabric,False,Landfill
+metal,False,Recycling
+yard waste,False,Compost
+food scraps,False,Compost
+cardboard,False,Recycling
+mixed material,False,Landfill
+cardboard,False,Recycling
+foam,False,Landfill
+mixed material,False,Landfill
+foam,True,Landfill
+metal,False,Recycling
+mixed material,False,Landfill
+paper,True,Landfill
+yard waste,False,Compost
+glass,True,Landfill
+plastic,False,Recycling
+yard waste,False,Compost
+yard waste,True,Compost
+mixed material,False,Landfill
+mixed material,False,Landfill
+metal,True,Landfill
+metal,False,Recycling
+fabric,True,Landfill
+food scraps,True,Compost
+foam,False,Landfill
+plastic,True,Landfill
+foam,False,Landfill
+plastic,False,Recycling
+fabric,True,Landfill
+mixed material,True,Landfill
+foam,True,Landfill
+mixed material,True,Landfill
+metal,False,Recycling
+yard waste,True,Compost
+foam,False,Landfill
+foam,True,Landfill
+metal,False,Recycling
+foam,True,Landfill
+paper,True,Landfill
+cardboard,True,Landfill
+glass,True,Landfill
+glass,True,Landfill
+fabric,False,Landfill
+fabric,False,Landfill
+yard waste,False,Compost
+plastic,True,Landfill
+fabric,False,Landfill
+foam,True,Landfill
+foam,False,Landfill
+yard waste,True,Compost
+cardboard,True,Landfill
+cardboard,True,Landfill
+mixed material,True,Landfill
+foam,True,Landfill
+plastic,True,Landfill
+metal,True,Landfill
+glass,True,Landfill
+glass,False,Recycling
+yard waste,False,Compost
+metal,False,Recycling
+fabric,False,Landfill
+cardboard,False,Recycling
+foam,True,Landfill
+mixed material,True,Landfill
+yard waste,False,Compost
+glass,False,Recycling
+metal,False,Recycling
+glass,False,Recycling
+fabric,False,Landfill
+glass,False,Recycling
+food scraps,True,Compost
+paper,True,Landfill
+yard waste,False,Compost
+mixed material,True,Landfill
+foam,True,Landfill
+foam,True,Landfill
+paper,False,Recycling
+glass,True,Landfill
+yard waste,False,Compost
+plastic,True,Landfill
+yard waste,False,Compost
+paper,False,Recycling
+mixed material,True,Landfill
+yard waste,False,Compost
+yard waste,True,Compost
+mixed material,False,Landfill
+fabric,True,Landfill
+foam,True,Landfill
+glass,True,Landfill
+glass,False,Recycling
+mixed material,False,Landfill
+cardboard,False,Recycling
+glass,False,Recycling
+paper,False,Recycling
+paper,False,Recycling
+paper,False,Recycling
+plastic,True,Landfill
+mixed material,True,Landfill
+glass,False,Recycling
+cardboard,True,Landfill
+glass,True,Landfill
+yard waste,False,Compost
+glass,False,Recycling
+plastic,False,Recycling
+fabric,False,Landfill
+paper,True,Landfill
+paper,False,Recycling
+food scraps,False,Compost
+glass,True,Landfill
+foam,False,Landfill
+foam,True,Landfill
+plastic,True,Landfill
+fabric,True,Landfill
+foam,False,Landfill
+mixed material,False,Landfill
+plastic,True,Landfill
+mixed material,True,Landfill
+food scraps,False,Compost
+cardboard,False,Recycling
+glass,False,Recycling
+paper,True,Landfill
+fabric,True,Landfill
+glass,False,Recycling
+mixed material,True,Landfill
+foam,False,Landfill
+foam,True,Landfill
+plastic,True,Landfill
+metal,False,Recycling
+paper,True,Landfill
+plastic,True,Landfill
+glass,True,Landfill
+fabric,False,Landfill
+foam,False,Landfill
+metal,True,Landfill
+metal,False,Recycling
+plastic,False,Recycling
+fabric,True,Landfill
+plastic,False,Recycling
+cardboard,True,Landfill
+mixed material,True,Landfill
+foam,False,Landfill
+cardboard,True,Landfill
+fabric,False,Landfill
+glass,True,Landfill
+foam,False,Landfill
+food scraps,False,Compost
+paper,True,Landfill
+fabric,False,Landfill
+fabric,True,Landfill
+yard waste,False,Compost
+yard waste,True,Compost
+yard waste,False,Compost
+foam,True,Landfill
+fabric,True,Landfill
+plastic,True,Landfill
+foam,False,Landfill
+foam,False,Landfill
+plastic,False,Recycling
+mixed material,False,Landfill
+yard waste,True,Compost
+plastic,True,Landfill
+fabric,True,Landfill
+food scraps,True,Compost
+glass,True,Landfill
+paper,True,Landfill
+fabric,True,Landfill
+metal,True,Landfill
+fabric,True,Landfill
+foam,True,Landfill
+cardboard,False,Recycling
+mixed material,True,Landfill
+cardboard,True,Landfill
+food scraps,True,Compost
+foam,True,Landfill
+plastic,False,Recycling
+foam,False,Landfill
+paper,True,Landfill
+yard waste,True,Compost
+yard waste,True,Compost
+food scraps,False,Compost
+plastic,False,Recycling
+yard waste,True,Compost
+glass,True,Landfill
+mixed material,True,Landfill
+yard waste,True,Compost
+fabric,True,Landfill
+metal,True,Landfill
+fabric,False,Landfill
+mixed material,False,Landfill
+cardboard,True,Landfill
+cardboard,False,Recycling
+plastic,False,Recycling
+yard waste,True,Compost
+paper,True,Landfill
+food scraps,False,Compost
+metal,False,Recycling
+glass,True,Landfill
+metal,True,Landfill
+paper,False,Recycling
+fabric,True,Landfill
+mixed material,False,Landfill
+paper,False,Recycling
+yard waste,True,Compost
+mixed material,False,Landfill
+foam,False,Landfill
+cardboard,True,Landfill
+glass,True,Landfill
+glass,False,Recycling
+foam,True,Landfill
+fabric,False,Landfill
+yard waste,True,Compost

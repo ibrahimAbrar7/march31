@@ -13,3 +13,120 @@ relate to energy use and introduces regression.
 Conclusion:
 The result is a classroom estimate, not a utility-bill forecast or a
 measurement of actual household consumption.
+
+VIVA QUESTIONS AND ANSWERS
+
+1. What is the aim of this project?
+   To demonstrate regression by estimating example daily household
+   electricity use from household, weather, and appliance-use inputs.
+
+2. Which SDG is connected to this project?
+   SDG 7, Affordable and Clean Energy. The project supports classroom
+   discussion about energy-use awareness, not measurement of SDG progress.
+
+3. What is the problem statement?
+   To explore how selected household and weather inputs relate to an
+   illustrative daily energy-use estimate.
+
+4. Is this classification or regression?
+   Regression, because the target is a continuous energy-use value in
+   kWh/day.
+
+5. Is the model supervised or unsupervised?
+   Supervised, because each generated example includes inputs and a numerical
+   daily_energy_kwh target.
+
+6. Where does the dataset come from?
+   train_model.py creates the synthetic dataset in memory using NumPy. It is
+   not collected from real households.
+
+7. How many examples are generated?
+   1,200 reproducible examples, using random seed 42.
+
+8. What are the model inputs?
+   Household members, outdoor temperature, air-conditioner hours, heating
+   hours, fan hours, lighting hours, other-appliance hours, and whether the
+   day is a weekend.
+
+9. What is the target variable?
+   daily_energy_kwh, the generated estimate of daily energy use in kWh.
+
+10. How is the synthetic target created?
+    A made-up formula adds a base value, household size, appliance-use
+    contributions, weekend use, cooling or heating load based on temperature,
+    and random noise. The result is clipped to at least 2 kWh.
+
+11. Why does temperature affect the generated target?
+    The teaching formula adds cooling load above 24°C and heating load below
+    18°C. This is an illustrative rule, not a measured household relationship.
+
+12. Which algorithm is used?
+    RandomForestRegressor with 160 trees, maximum depth 14, minimum 2 samples
+    per leaf, and random_state=42.
+
+13. Why is Random Forest Regression suitable for this demonstration?
+    It combines decision trees and can represent non-linear patterns in
+    tabular data. The project uses it to estimate a numerical target.
+
+14. Why is this a regression model rather than a classifier?
+    The output is a number of kWh per day, not one of several named classes.
+
+15. How is the train/test split performed?
+    train_test_split assigns 80% of examples to training and 20% to testing,
+    with random_state=42.
+
+16. What does MAE mean?
+    Mean Absolute Error is the average absolute difference between predicted
+    and generated energy values, measured in kWh/day.
+
+17. What does RMSE mean?
+    Root Mean Squared Error is the square root of mean squared error, in
+    kWh/day. It gives larger errors relatively more influence.
+
+18. What does R-squared mean?
+    It compares the model with a mean-target baseline on the test set. It is
+    not a percentage of correct predictions or real-world accuracy.
+
+19. Why are the metrics not proof of actual household accuracy?
+    The test examples are generated from the same formula as the training
+    examples. The metrics show how well the model learns that formula only.
+
+20. Why is no CSV generated?
+    The training script generates the teaching data in memory and trains
+    directly from it; a separate dataset file is not required.
+
+21. What does weekend represent?
+    It is a binary feature: 1 for a weekend and 0 for a weekday.
+
+22. What is the generated-data reference average in the app?
+    It is the average target value across the generated examples. It is only
+    a synthetic reference, not a typical household benchmark.
+
+23. How does the app validate values?
+    validate_inputs checks that each input is finite and within the
+    configured demo range. Streamlit number inputs also define bounds.
+
+24. Why does the app check the scikit-learn version?
+    Pickled models may be incompatible across scikit-learn versions. The app
+    compares the model's training version with the installed version.
+
+25. What are the main limitations?
+    The data is synthetic, important factors such as appliance efficiency
+    and building insulation are missing, and there is no real meter data.
+
+26. Can this predict a utility bill?
+    No. It estimates a synthetic daily kWh target and does not include actual
+    tariffs, meter readings, or household billing details.
+
+27. What ethical or practical point should you mention?
+    The estimate should be used for learning and discussion only, not to judge
+    households or make decisions about their energy access.
+
+28. How could the project be improved?
+    Use consent-based, anonymized smart-meter data, document units and
+    collection periods, add relevant factors, and evaluate on households not
+    used in training.
+
+29. How do you run the project?
+    From the project folder, install requirements, run `python train_model.py`,
+    then run `python -m streamlit run app.py`.

@@ -12,3 +12,120 @@ how data science can be used to explore health-related measurements.
 Conclusion:
 The output is a relative educational estimate, not a diagnosis, probability,
 or medical recommendation. The dataset's values are standardized indexes.
+
+VIVA QUESTIONS AND ANSWERS
+
+1. What is the aim of this project?
+   To demonstrate regression using baseline health-related features to
+   estimate a quantitative diabetes disease-progression score from a public
+   teaching dataset.
+
+2. Which SDG is connected to the project?
+   SDG 3, Good Health and Well-Being. The connection is educational: the
+   project demonstrates analysis of a health-related dataset.
+
+3. Does this app diagnose diabetes?
+   No. The target is a quantitative disease-progression measure one year after
+   baseline, not a diagnosis, disease probability, or treatment recommendation.
+
+4. What is the problem statement?
+   To show how supervised machine learning can model a continuous outcome from
+   several baseline features.
+
+5. Is this classification or regression?
+   Regression, because the output is a numerical progression score rather
+   than a category.
+
+6. Is this supervised or unsupervised learning?
+   Supervised learning, because the dataset contains input features and a
+   known quantitative target for each record.
+
+7. Where does the dataset come from?
+   It is scikit-learn's built-in diabetes dataset, which is available locally
+   through the installed scikit-learn package; no separate download is needed.
+
+8. How large is the dataset?
+   It contains 442 records and 10 baseline features.
+
+9. What are the features?
+   Age, sex, body mass index, blood pressure, and six serum-measurement
+   indices: s1 through s6.
+
+10. What does the target represent?
+    A quantitative measure of diabetes disease progression approximately one
+    year after the baseline measurements in the original teaching dataset.
+
+11. Why are the feature values described as standardized?
+    The dataset scales its measurements to standardized indices. They are
+    not raw values in familiar clinical units and should not be read as such.
+
+12. Which algorithm is used?
+    RandomForestRegressor, configured by build_model() in model_utils.py.
+
+13. How is the Random Forest configured?
+    It uses 200 trees, maximum depth 4, minimum 3 samples per leaf, and
+    random_state=42.
+
+14. Why use Random Forest Regression?
+    It combines many decision trees and can model non-linear patterns in
+    tabular data. This project uses it as a teaching model, not as a clinical
+    choice.
+
+15. What is the difference between a Random Forest and one decision tree?
+    A single tree makes a prediction through one set of splits. A Random
+    Forest combines many trees to produce a more stable prediction.
+
+16. What happens when the dashboard starts?
+    app.py loads the built-in dataset, builds the configured model, and fits
+    it locally. Streamlit caches the fitted model for the app session.
+
+17. Does train_model.py save the model used by the dashboard?
+    No. train_model.py fits a separate model to report held-out metrics; the
+    dashboard trains its own model at startup using the full dataset.
+
+18. How are training and test data separated in train_model.py?
+    train_test_split uses 80% for training and 20% for testing, with
+    random_state=42.
+
+19. What is MAE?
+    Mean Absolute Error is the average absolute difference between predicted
+    and actual target scores, in target-score units.
+
+20. What is RMSE?
+    Root Mean Squared Error is the square root of the average squared error.
+    It uses target-score units and gives larger errors relatively more weight.
+
+21. What is R-squared?
+    R-squared compares model predictions with a mean-target baseline on the
+    test set. It is not a percentage of correct predictions and can be
+    negative.
+
+22. Is the displayed output a probability?
+    No. It is a regression estimate of the target score, not a probability.
+
+23. What does the feature-importance chart show?
+    It shows the Random Forest's relative feature-importance values. These
+    describe the fitted model and do not prove that a feature causes disease
+    progression.
+
+24. What do the app sliders represent?
+    They let the user explore values within the dataset's observed ranges.
+    Their displayed values are on the dataset's standardized scale.
+
+25. What are the main limitations?
+    The dataset is small, features are standardized, and the prediction is
+    based on a historical teaching dataset. The app is not validated for
+    diagnosis, treatment, or individual medical decisions.
+
+26. What ethical point should you explain?
+    Health-related predictions can be misunderstood or misused. This demo
+    must not be used to diagnose, label, or make care decisions about people.
+
+27. What is the role of Streamlit?
+    Streamlit creates the interactive web app, including the sliders,
+    prediction display, dataset details, and feature-importance chart.
+
+28. How do you run the project?
+    From the project folder, install requirements and run
+    `python -m streamlit run app.py`. The dashboard fits its model when it
+    starts. `python train_model.py` is optional and prints evaluation metrics.

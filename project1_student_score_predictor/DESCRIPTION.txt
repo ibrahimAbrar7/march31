@@ -13,3 +13,149 @@ students discuss study planning and academic performance.
 Conclusion:
 The model provides an estimate, not an official grade or a guarantee of
 future performance. Results depend on synthetic training examples.
+
+VIVA QUESTIONS AND ANSWERS
+
+1. What is the aim of your project?
+   To demonstrate how a regression model can use four example student-related
+   inputs to estimate a numerical exam score.
+
+2. What is the problem statement?
+   To build a simple educational demonstration of predicting a continuous
+   score from study and lifestyle features.
+
+3. Which SDG is connected to this project?
+   It has an indirect connection to SDG 4, Quality Education, because it is
+   an AI demonstration in an education setting. It does not measure progress
+   toward SDG 4.
+
+4. What is artificial intelligence?
+   AI is the field of building computer systems that perform tasks such as
+   recognizing patterns, making predictions, or understanding language.
+
+5. What is machine learning?
+   Machine learning is a part of AI where a model learns patterns from
+   examples and uses them to make predictions.
+
+6. Is this supervised or unsupervised learning?
+   Supervised learning, because each generated record has input features and
+   a known exam_score target.
+
+7. Is this classification or regression?
+   Regression. The model predicts a continuous numerical value rather than a
+   category.
+
+8. What are the input features?
+   Hours studied per day, attendance percentage, previous exam score, and
+   average sleep hours per night.
+
+9. What is the target variable?
+   exam_score, a generated score between 0 and 100.
+
+10. Where did the data come from?
+    The data is synthetic and generated locally by generate_data.py. It is
+    not collected from real students.
+
+11. How many records are in the dataset?
+    The generator creates 300 student records.
+
+12. Why use synthetic data?
+    It allows the project to run without collecting personal student data.
+    It is reproducible and suitable for demonstrating a basic workflow, but
+    it cannot establish real student-performance relationships.
+
+13. How is the synthetic exam score calculated?
+    The generator applies an illustrative weighted formula to study hours,
+    attendance, previous score, and sleep; adds Gaussian random noise; then
+    rounds and clips the score to 0-100.
+
+14. What is random noise and why add it?
+    Noise is random variation added to the formula. It makes examples less
+    perfectly predictable, but it does not make the dataset real.
+
+15. What does clipping the score mean?
+    Values below zero are set to zero and values above 100 are set to 100,
+    keeping the generated target within the chosen score range.
+
+16. Which algorithm is used?
+    Linear Regression, a supervised algorithm that fits a linear relationship
+    between input features and a numerical target.
+
+17. Why use Linear Regression?
+    It is relatively simple to explain and suitable for introducing
+    regression, coefficients, and numerical prediction.
+
+18. What does a coefficient mean?
+    In a linear model, a coefficient represents the model's estimated change
+    in the predicted score for a one-unit change in that feature, holding the
+    other features constant. It does not prove a real-world cause.
+
+19. Why split the data into training and test sets?
+    The model learns from the training set. The test set estimates how well
+    it predicts records not used to fit the model.
+
+20. What does random_state=42 do?
+    It makes the train/test split reproducible.
+
+21. What is MAE?
+    Mean Absolute Error is the average absolute difference between predicted
+    and actual target values. Its unit here is score points.
+
+22. What is MSE?
+    Mean Squared Error is the average squared prediction error. Squaring
+    gives larger errors more influence.
+
+23. What is RMSE?
+    Root Mean Squared Error is the square root of MSE. It is expressed in
+    score points and penalizes large errors more than MAE.
+
+24. What is R-squared?
+    R-squared compares model performance with a simple mean-target baseline
+    on the evaluated data. It is not a percentage of predictions that are
+    correct and can be negative on some test sets.
+
+25. Do the evaluation metrics prove real predictive accuracy?
+    No. They compare predictions with synthetic target values made by the
+    same illustrative formula. They do not validate performance on students.
+
+26. How does the app keep the predicted score within 0-100?
+    After prediction, app.py clips the result so it cannot be below zero or
+    above 100.
+
+27. Can the model tell whether a student will pass or fail?
+    It returns a score estimate, but it is not validated for pass/fail
+    decisions and should not be used for grading or student placement.
+
+28. Does this project prove that more study or sleep causes higher marks?
+    No. The patterns are built into the synthetic formula. The project does
+    not use a controlled study or real student data to establish causation.
+
+29. What ethical concern should you mention?
+    Predictions about students could be unfair or misleading if treated as
+    facts. This synthetic classroom demo must not be used to label, rank,
+    grade, or make decisions about real students.
+
+30. What happens if model.pkl is missing?
+    The app displays an instruction to generate the data and train the model
+    before starting the dashboard.
+
+31. What is the role of Streamlit?
+    Streamlit creates the interactive web dashboard using Python, so the
+    model can be demonstrated through sliders and visualizations.
+
+32. What are the main limitations?
+    The dataset is small and synthetic, the formula is simplified, relevant
+    factors are omitted, and the model has not been evaluated on real students.
+
+33. How could this project be improved?
+    With appropriate consent and privacy protection, a future study could
+    use a representative real dataset, document how it was collected, check
+    for bias, compare models, and evaluate on an independent test group.
+
+34. What are the main AI Project Cycle stages in this project?
+    Problem scoping, data acquisition or generation, data exploration,
+    modelling, evaluation, and deployment in the Streamlit app.
+
+35. How do you run the project?
+    From the project folder, run python generate_data.py, then
+    python train_model.py, and finally python -m streamlit run app.py.

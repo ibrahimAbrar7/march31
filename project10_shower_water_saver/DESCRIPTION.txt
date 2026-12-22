@@ -13,3 +13,102 @@ everyday example.
 Conclusion:
 The figures are educational estimates, not measured water use. Actual flow
 depends on the shower and should be measured for a more accurate result.
+
+VIVA QUESTIONS AND ANSWERS
+
+1. What is the aim of this project?
+   To estimate example shower-water use and compare it with a scenario in
+   which the shower is two minutes shorter.
+
+2. Which SDG is connected to this project?
+   SDG 6, Clean Water and Sanitation. The project encourages discussion about
+   everyday water conservation.
+
+3. What is the problem statement?
+   To demonstrate a simple regression model with shower duration and flow
+   rate as the basis for an illustrative water-use estimate.
+
+4. Is this classification or regression?
+   Regression, because the model predicts a continuous amount of water in
+   litres.
+
+5. Is the model supervised or unsupervised?
+   Supervised learning, because each generated example includes an input
+   value and a numerical water-use target.
+
+6. Where did the data come from?
+   generate_data.py generates 400 synthetic examples using Python's random
+   module and seed 42. The examples are not measurements from real showers.
+
+7. What is the model's input feature?
+   effective_flow_liters, calculated as shower minutes multiplied by flow
+   rate in litres per minute.
+
+8. What is the target variable?
+   shower_water_liters, the synthetic amount of water used for one shower.
+
+9. How are the target examples generated?
+   The generator adds a small random variation to effective flow and limits
+   the result to at least zero. This is a teaching formula, not measured use.
+
+10. Which model is used?
+    LinearRegression from scikit-learn.
+
+11. Why use Linear Regression?
+    It is easy to explain for a numerical target and can demonstrate a
+    relationship between effective shower flow and water volume.
+
+12. What happens when the user submits the form?
+    The app multiplies shower length by flow rate and asks the saved model
+    for an estimate of litres per shower.
+
+13. How is the shorter-shower scenario calculated?
+    The app subtracts two minutes from shower length, with a minimum of one
+    minute, keeps the flow rate the same, and predicts the shorter scenario.
+
+14. How is the weekly difference calculated?
+    It subtracts the shorter-shower estimate from the current estimate,
+    prevents a negative difference, then multiplies by showers per week.
+
+15. Does the model directly use the number of showers per week?
+    No. The regression model predicts water for one shower. The app uses
+    showers per week only to scale the scenario difference.
+
+16. What is MAE?
+    Mean Absolute Error is the average absolute error between predictions
+    and generated targets, measured in litres per shower.
+
+17. What does R-squared mean?
+    It compares predictions with a mean-target baseline on the test data.
+    It is not a percentage of correct predictions or real-world accuracy.
+
+18. Why are the evaluation metrics limited?
+    The training and test rows are both created from the same synthetic
+    formula. Metrics show fit to that formula, not measured shower use.
+
+19. How are training and test records separated?
+    trainingdata.py uses an 80/20 train_test_split with random_state=42.
+
+20. What are the main limitations?
+    The data is synthetic, flow rates may not match the user's shower, and
+    the model does not measure actual water use or pressure changes.
+
+21. How could a user get a more accurate flow rate?
+    Measure the shower's actual flow rate safely using a suitable container
+    and a timed measurement, or use reliable manufacturer information.
+
+22. What is the ethical or practical message?
+    The app offers a conservation scenario, not a measured saving or a
+    judgment about how much water a household uses.
+
+23. How does this relate to SDG 6?
+    It offers a simple classroom prompt about water use and conservation.
+    It does not measure community water access or SDG progress.
+
+24. What happens if the model is missing or incompatible?
+    The app shows an error and asks the user to generate data and train the
+    model. It also checks the scikit-learn version used for training.
+
+25. How do you run the project?
+    From the project folder, run `python generate_data.py`, then
+    `python trainingdata.py`, then `python -m streamlit run app.py`.
