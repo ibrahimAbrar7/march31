@@ -1,0 +1,105 @@
+Project 18: Rainwater Harvesting Potential Estimator
+SDG: 6 - Clean Water and Sanitation
+
+Description:
+The Streamlit app estimates potential rainwater collection for a chosen
+period from effective roof area, rainfall depth, and a user-selected
+effective collection factor. It presents both a transparent formula result
+and a Random Forest regression demonstration.
+
+Formula:
+One millimetre of rainfall on one square metre represents one litre of
+water. The simplified estimate is:
+
+    harvestable litres = rainfall in mm * roof area in m2 * effective factor
+
+The effective factor is an illustrative input for runoff and collection
+losses. It varies by site and system. The app's default is not a universal
+standard and must not be used as a design assumption without local support.
+
+AI Project Cycle:
+generate_data.py creates 2,500 synthetic examples from the simplified
+formula. train_model.py uses a RandomForestRegressor and an 80/20 held-out
+split. The Streamlit app loads the saved model, accepts user inputs, displays
+formula and model estimates, and shows training data and evaluation metrics.
+
+Important Limitations:
+The generated target values are calculated from the same simplified formula
+that motivates the estimate. The model metrics only show how well the model
+approximates those generated examples. They are not validation against
+measured rainwater systems and do not prove real-world accuracy. Actual
+collection depends on rainfall records, roof material and condition, system
+design, first-flush diversion, leakage, storage capacity, and local rules.
+The project is an educational connection to SDG 6 and does not measure SDG
+progress or provide engineering advice.
+
+VIVA QUESTIONS AND ANSWERS
+
+1. What is the aim of this project?
+   To demonstrate regression and estimate potential rainwater volume using
+   roof area, rainfall, and an effective collection factor.
+
+2. Which SDG is connected to this project?
+   SDG 6, Clean Water and Sanitation. The project discusses water
+   conservation but does not measure SDG progress.
+
+3. What is the problem statement?
+   To explore how catchment area and rainfall affect the theoretical amount
+   of water that could be collected.
+
+4. Is this classification or regression?
+   Regression, because the target is a continuous numerical volume in litres.
+
+5. What are the input features?
+   Roof area in square metres, rainfall in millimetres for the chosen period,
+   and an effective collection factor from 0.55 to 0.95.
+
+6. What is the target variable?
+   harvestable_liters, the synthetic formula-based estimate in litres.
+
+7. Where does the training data come from?
+   generate_data.py creates 2,500 reproducible synthetic examples using
+   random seed 42. The examples are not measured system data.
+
+8. How is the synthetic target calculated?
+   Roof area in square metres is multiplied by rainfall in millimetres and
+   by the effective collection factor. One millimetre on one square metre
+   corresponds to one litre before losses.
+
+9. Which algorithm is used?
+   RandomForestRegressor from scikit-learn.
+
+10. How is the data divided?
+    train_test_split uses 80% for training and 20% for testing with
+    random_state=42.
+
+11. What do MAE and RMSE mean here?
+    They summarize differences between model predictions and synthetic
+    formula-generated targets, in litres. They do not describe real-system
+    errors.
+
+12. What does R-squared mean here?
+    It compares predictions with a mean-target baseline on the held-out
+    synthetic examples. It is not proof of real-world accuracy.
+
+13. Why show both a formula and a model estimate?
+    The formula makes the assumptions visible. The model demonstrates a
+    regression workflow and can be compared with the formula output.
+
+14. Is the collection factor universal?
+    No. It is an illustrative input. Runoff and collection losses depend on
+    local roof and system conditions and require local justification.
+
+15. Can this app be used to design a real system?
+    No. It does not account for all site conditions, storage design, local
+    codes, or verified collection performance.
+
+16. How could the project be improved?
+    Compare estimates with documented rainfall and measured collection from
+    real systems, record assumptions, and evaluate on sites not used during
+    model development.
+
+17. How do you run the project?
+    From the project folder, run `python -m pip install -r requirements.txt`,
+    `python generate_data.py`, `python train_model.py`, and
+    `python -m streamlit run app.py`.
